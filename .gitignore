@@ -1,0 +1,42 @@
+#1337Hero's Overkill Git Ignore!
+
+/.agents/
+/.aws/
+/.codex/
+/.venv/
+/refs/
+/vendor/
+/out/
+/archive/
+/dist/
+/viewer/target/
+
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+.env.*
+
+# Deployment (instance-specific)
+
+# Custom extensions (private per-deployment features)
+
+# IDE
+.idea/
+.vscode/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# Editor directories and files
+._*
+.DS_Store
+.Spotlight-V100
+.Trashes
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

@@ -1,0 +1,20 @@
+[package]
+name = "foundry-viewer"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+bevy = { version = "0.19", features = ["jpeg"] }
+bevy_mod_openxr = "0.6"
+bevy_mod_xr = "0.6"
+half = "2"
+
+[dev-dependencies]
+gltf = { version = "1.4", default-features = false, features = ["utils", "names"] }
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
